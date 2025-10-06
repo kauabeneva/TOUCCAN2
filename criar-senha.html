@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Touccan — Criar Senha</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body class="criar-senha-body">
+
+  <!-- HEADER -->
+  <header class="criar-senha-header">
+    <div class="criar-senha-header-left">
+      <a class="criar-senha-back" href="criar-conta.html" title="Voltar">
+        &#x2190;
+      </a>
+      <span class="criar-senha-page-title">Criar conta</span>
+    </div>
+
+    <div class="criar-senha-logo">
+      <img src="assets/logo.png" alt="Touccan" class="criar-senha-logo-img" />
+      <span class="criar-senha-logo-text">Touccan</span>
+    </div>
+  </header>
+
+  <!-- MAIN -->
+  <main class="criar-senha-main">
+    <section class="criar-senha-card">
+
+      <!-- lado esquerdo -->
+      <div class="criar-senha-left">
+        <h2 class="criar-senha-left-title">Crie uma conta</h2>
+        <p class="criar-senha-left-text">
+          O que está esperando? Garanta já a sua compra, e aproveite as ofertas especiais que preparamos para você.
+          Na nossa plataforma, você tem tudo o que precisa, com segurança, praticidade e o melhor preço.
+        </p>
+        <p class="criar-senha-left-login">
+          Já tem uma conta?
+          <a class="criar-senha-left-login-link" href="login.html">Entrar</a>
+        </p>
+      </div>
+
+      <!-- divisor -->
+      <div class="criar-senha-divider" aria-hidden="true"></div>
+
+      <!-- lado direito (form senha) -->
+      <div class="criar-senha-right">
+        <form class="criar-senha-form" action="home.html" method="post" novalidate>
+          <label class="criar-senha-label">
+            Senha
+            <div class="criar-senha-input-wrap">
+              <input class="criar-senha-input" type="password" name="senha" required />
+              <button type="button" class="criar-senha-toggle-pass">👁</button>
+            </div>
+          </label>
+
+          <label class="criar-senha-label">
+            Confirmar senha
+            <div class="criar-senha-input-wrap">
+              <input class="criar-senha-input" type="password" name="confirma_senha" required />
+              <button type="button" class="criar-senha-toggle-pass">👁</button>
+            </div>
+          </label>
+
+          <!-- requisitos da senha -->
+          <ul class="criar-senha-requisitos">
+            <li>✔ Ser maior que oito caracteres.</li>
+            <li>✘ Conter no mínimo dois caracteres numéricos (0-9).</li>
+            <li>✔ Conter no mínimo um caractere especial (@$%#!).</li>
+            <li>✔ Conter no mínimo uma letra maiúscula.</li>
+          </ul>
+
+          <label class="criar-senha-checkbox">
+            <input type="checkbox" required />
+            Li e concordo com os <a href="#">Termos e Condições</a>
+          </label>
+
+          <button type="submit" class="criar-senha-btn">Continuar</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+</body>
+</html>

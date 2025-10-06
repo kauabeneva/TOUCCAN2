@@ -1,0 +1,105 @@
+<!doctype html> 
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Touccan — Criar Conta</title>
+
+  <!-- fonte similar à imagem -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+
+  <!-- arquivo CSS (mesma pasta por padrão) -->
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body class="crie_conta-body">
+
+  <!-- Cabeçalho/topo -->
+  <header class="crie_conta-header">
+    <div class="crie_conta-header-left">
+      <!-- ícone de voltar (apenas decorativo aqui) -->
+      <a class="crie_conta-back" href="index.html" title="Voltar">
+        &#x2190;
+      </a>
+      <span class="crie_conta-page-title">Criar conta</span>
+    </div>
+
+    <div class="crie_conta-logo">
+      <!-- substitua por sua logo se quiser -->
+      <img src="assets/logo.png" alt="Touccan" class="crie_conta-logo-img" />
+      <span class="crie_conta-logo-text">Touccan</span>
+    </div>
+  </header>
+
+  <!-- Layout principal card -->
+  <main class="crie_conta-main">
+    <section class="crie_conta-card">
+
+      <!-- coluna esquerda (avatar + texto) -->
+      <div class="crie_conta-left">
+        <div class="crie_conta-avatar-wrap">
+          <div class="crie_conta-avatar">
+            <!-- avatar placeholder (troque pela imagem real se tiver) -->
+            <svg width="80" height="80" viewBox="0 0 24 24" class="crie_conta-avatar-icon" aria-hidden="true">
+              <circle cx="12" cy="8" r="3.2" fill="#e6e6e6"></circle>
+              <path d="M4 20c0-3.3 4.5-6 8-6s8 2.7 8 6" fill="#e6e6e6"></path>
+            </svg>
+            <button class="crie_conta-avatar-camera" aria-label="Adicionar foto">📷</button>
+          </div>
+        </div>
+
+        <h2 class="crie_conta-left-title">Crie uma conta</h2>
+
+        <p class="crie_conta-left-text">
+          O que está esperando? Garanta já a sua compra, e aproveite as ofertas especiais que preparamos para você.
+          Na nossa plataforma, você tem tudo o que precisa, com segurança, praticidade e o melhor preço.
+        </p>
+
+        <p class="crie_conta-left-login">
+          Já tem uma conta?
+          <a class="crie_conta-left-login-link" href="login.html">Entrar</a>
+        </p>
+      </div>
+
+      <!-- divisor vertical -->
+      <div class="crie_conta-divider" aria-hidden="true"></div>
+
+      <!-- coluna direita (form) -->
+      <div class="crie_conta-right">
+        <!-- 🚀 corrigido: envia para criar-senha.html -->
+        <form class="crie_conta-form" action="criar-senha.html" method="post" novalidate>
+          <label class="crie_conta-label">
+            Nome de Usuário
+            <input class="crie_conta-input" type="text" name="username" placeholder="abracadaba santos" required />
+          </label>
+
+          <label class="crie_conta-label">
+            Email
+            <input class="crie_conta-input" type="email" name="email" placeholder="abracadaba@santos.com.br" required />
+          </label>
+
+          <label class="crie_conta-label">
+            CPF
+            <input class="crie_conta-input" type="text" name="cpf" placeholder="000.000.000-00" required />
+          </label>
+
+          <div class="crie_conta-row">
+            <label class="crie_conta-label crie_conta-half">
+              Data de nascimento
+              <input class="crie_conta-input" type="text" name="nascimento" placeholder="01/01/0000" required />
+            </label>
+
+            <label class="crie_conta-label crie_conta-half">
+              Telefone
+              <input class="crie_conta-input" type="text" name="telefone" placeholder="(11) 96775-5089" required />
+            </label>
+          </div>
+
+          <!-- 🚀 botão corrigido -->
+          <button type="submit" class="crie_conta-btn">Continuar</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+</body>
+</html>
